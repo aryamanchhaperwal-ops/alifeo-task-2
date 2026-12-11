@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript artifacts
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Uploaded media & archives
+server/uploads/*
+!server/uploads/.gitkeep
+*.zip
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
